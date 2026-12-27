@@ -1,10 +1,10 @@
 # The Meridian: South Asia, the Himalaya and the Islamic World
 
-From Córdoba to Java, to walk through in the browser: 1,046 real works in 29 rooms, with labels in English, Japanese and Chinese.
+From Córdoba to Java, to walk through in the browser: 1,079 real works in 29 rooms, with labels in English, Japanese and Chinese.
 
 **Visit: https://chrisouta.github.io/meridian_southasia/**
 
-Behind a Mughal gatehouse of red sandstone lies a garden with four channels of water, and behind the garden three halls: a temple of granite pillars, a hall of carpets, and the assembly hall of a Tibetan monastery. To the west is the Islamic world: early Islam, Spain and North Africa, Nishapur, Kashan, Mamluk Cairo, the Ottomans, Qur'ans, the Book of Kings, Safavid and Mughal painting. To the east are ancient India, Gandhara, the Guptas, the bronzes of the south, Rajput and Pahari painting, Nepal, Tibetan armour, Siam, Angkor and Java. It is a sister of [The Meridian](https://chrisouta.github.io/meridian_museum/), the general museum.
+Behind a Mughal gatehouse of red sandstone lies a garden with four channels of water, and behind the garden three halls: a temple of granite pillars, a hall of carpets, and the assembly hall of a Tibetan monastery. To the west is the Islamic world: early Islam, Spain and North Africa, Nishapur, Kashan, Mamluk Cairo, the Ottomans, Qur'ans, the Book of Kings, Safavid and Mughal painting. To the east are ancient India, Gandhara, the Guptas, the bronzes of the south, Rajput and Pahari painting, Nepal, Tibetan armour, Siam, Angkor and Java. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
 
 ## Walking
 
