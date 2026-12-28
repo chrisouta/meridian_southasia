@@ -4,6 +4,8 @@ From Córdoba to Java, to walk through in the browser: 1,079 real works in 29 ro
 
 **Visit: https://chrisouta.github.io/meridian_southasia/**
 
+It is one of fourteen museums in the gardens round a lake. The gate at the end of its garden leads out into [the valley](https://chrisouta.github.io/meridian_museum/), and from there to all the others.
+
 Behind a Mughal gatehouse of red sandstone lies a garden with four channels of water, and behind the garden three halls: a temple of granite pillars, a hall of carpets, and the assembly hall of a Tibetan monastery. To the west is the Islamic world: early Islam, Spain and North Africa, Nishapur, Kashan, Mamluk Cairo, the Ottomans, Qur'ans, the Book of Kings, Safavid and Mughal painting. To the east are ancient India, Gandhara, the Guptas, the bronzes of the south, Rajput and Pahari painting, Nepal, Tibetan armour, Siam, Angkor and Java. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
 
 ## Walking
@@ -13,7 +15,7 @@ Behind a Mughal gatehouse of red sandstone lies a garden with four channels of w
 | Move | W A S D or the arrow keys; on a touchscreen, the stick at the lower left |
 | Look | drag, or press F for mouse look |
 | Step up to a work | click it |
-| Plan, tours, catalogue | the buttons at the top right |
+| Map, tours, catalogue, evening | the buttons at the top right |
 
 ## Sources and their licences
 
